@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshay P | DevOps Engineer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      color: #00bcd4;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    section {
+      padding: 20px 10px;
+      min-height: 20vh;
+    }
+
+    /* ======== HERO ======== */
+    #home {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 50vh;
+      text-align: left;
+    }
+
+    #home h2 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+      color: #00bcd4;
+    }
+
+    #home h3 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      color: #ccc;
+    }
+
+    #home p {
+      max-width: 600px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00bcd4;
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background: #0195a4;
+    }
+
+    /* ======== SECTION HEADINGS ======== */
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #00bcd4;
+    }
+
+    /* ======== ABOUT ======== */
+    #about p {
+      max-width: 700px;
+      color: #ccc;
+      font-size: 1rem;
+    }
+
+    /* ======== SKILLS ======== */
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 15px;
+      margin-top: 2px;
+    }
+
+    .skill {
+      background: #111;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid transparent;
+      transition: 0.3s;
+      font-size: 0.95rem;
+    }
+
+    .skill:hover {
+      border: 1px solid #00bcd4;
+      transform: translateY(-5px);
+    }
+
+    /* ======== PROJECTS ======== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.03);
+      border: 1px solid #00bcd4;
+    }
+
+    .project-card h3 {
+      color: #00bcd4;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    /* ======== CONTACT ======== */
+    .display-con{
+     display: flex;
+flex-direction:column;
+width:100vw;
+justify-items:center;
+align-items:center;
+}
+    form {
+      min-width: 300px;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      width: 100%;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      background: #222;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #000;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    /* ======== RESPONSIVE ======== */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 12px 20px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      #home h2 {
+        font-size: 1.8rem;
+      }
+
+      #home h3 {
+        font-size: 1.1rem;
+      }
+
+      section {
+        padding: 80px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Akshay P</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ======== HOME ======== -->
+  <section id="home">
+    <h2>Hi, I'm Akshay 👋</h2>
+    <h3>DevOps Engineer | Computer Science Graduate (2025)</h3>
+    <p>
+      Passionate about building scalable, automated systems using cloud and DevOps tools.
+      I recently completed my Bachelor's in Computer Science from SNS College of Technology and now focus on AWS and automation.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <!-- ======== ABOUT ======== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a DevOps Engineer with a strong foundation in Computer Science and Cloud Infrastructure.
+      I specialize in deploying and managing applications using AWS services like EC2 and S3.
+      My goal is to continuously improve software delivery through automation and CI/CD pipelines.
+    </p>
+  </section>
+
+  <!-- ======== SKILLS ======== -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">AWS (EC2, S3)</div>
+      <div class="skill">Python</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Linux</div>
+      <div class="skill">CI/CD</div>
+    </div>
+  </section>
+
+  <!-- ======== PROJECTS ======== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Developed a responsive portfolio using HTML, CSS, and JavaScript to showcase my skills and DevOps journey.</p>
+      </div>
+      <div class="project-card">
+        <h3>AWS Static Website</h3>
+        <p>Deployed a static website on AWS S3 and EC2 instances, exploring AWS hosting and configuration.</p>
+      </div>
+      <div class="project-card">
+        <h3>Python Automation Scripts</h3>
+        <p>Built Python scripts for automating system tasks, log analysis, and resource management.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CONTACT ======== -->
+  <section id="contact" class="display-con">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Akshay P | DevOps Engineer</p>
+  </footer>
+
+  <script>
+    const form = document.querySelector("form");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Thanks for reaching out! Akshay will get back to you soon.");
+      form.reset();
+    });
+  </script>
+</body>
+</html>
